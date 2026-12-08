@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mahek Kader👋
 
-<!--
-**mahekkader31/mahekkader31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate **B.E. Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning**.
 
-Here are some ideas to get you started:
+I'm interested in software development, machine learning, problem-solving and exploring emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Education
+- B.E. Computer Science and Engineering (AI & ML)
+- Sathyabama Institute of Science and Technology
+
+### 💻 Technical Skills
+- **Languages:** Java, Python, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Machine Learning:** Supervised and Unsupervised Learning
+
+### 🌱 Currently Learning
+- Strengthening programming and problem-solving skills
+- Exploring Data Structures and Algorithms
+- Developing software development and machine learning skills
+
+### 🎯 Interests
+- Software Development
+- Backend Development
+- Artificial Intelligence & Machine Learning
+- Cloud Computing
+
+Always curious. Always learning.
